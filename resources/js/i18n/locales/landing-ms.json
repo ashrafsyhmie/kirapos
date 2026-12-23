@@ -941,5 +941,11 @@
         "cash": "Tunai",
         "total": "Jumlah",
         "charge": "Bayar"
+    },
+    "video": {
+        "badge": "Tontonan Produk 30 Saat",
+        "title": "Lihat KiraPOS Beraksi",
+        "desc": "Daripada bayaran RM & SST 6% dengan DuitNow QR hingga pemindahan stok pelbagai gudang, Paparan Dapur (KDS), dan segerak PWA luar talian.",
+        "unsupported": "Pelayar anda tidak menyokong main balik video HTML5."
     }
 }

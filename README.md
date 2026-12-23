@@ -1,14 +1,22 @@
 <p align="center">
-  <img src="brand/kirapos/kirapos-logo-horizontal.svg" alt="KiraPOS â€” Open-Source Malaysian Point of Sale" height="72">
+  <img src="brand/kirapos/kirapos-logo-horizontal.svg" alt="KiraPOS — Open-Source Malaysian Point of Sale" height="72">
 </p>
 
 # KiraPOS
 
-**KiraPOS** is an open-source, self-hosted Point of Sale (POS) and retail/F&B operations platform tailored for **Malaysian small and medium businesses** â€” built with **Laravel 13**, **Inertia.js 3**, **React 19**, **Tailwind CSS**, and **MySQL**.
+**KiraPOS** is an open-source, self-hosted Point of Sale (POS) and retail/F&B operations platform tailored for **Malaysian small and medium businesses** — built with **Laravel 13**, **Inertia.js 3**, **React 19**, **Tailwind CSS**, and **MySQL**.
 
 - **Live Demo / Instance:** [pos.ashrafsyhmie.my](https://pos.ashrafsyhmie.my)
 - **Built for Malaysia:** Malaysian Ringgit (**MYR / RM** with 2 decimal places), **SST 6%** default tax support, **DuitNow QR / FPX / Touch 'n Go eWallet / Cash** checkout flows, `Asia/Kuala_Lumpur` timezone, and **English (default) + Bahasa Melayu (`ms`)** localization.
 - **License:** GNU AGPL-3.0
+
+---
+
+## Launch Video (30s Walkthrough)
+
+[![Watch KiraPOS 30-Second Launch Video](public/media/kirapos-launch-poster.jpg)](https://pos.ashrafsyhmie.my/media/kirapos-launch.mp4)
+
+> Click the preview above to play the 30-second launch video ([pos.ashrafsyhmie.my/#video](https://pos.ashrafsyhmie.my/#video)) — showcasing Malaysian RM & SST 6% checkout with DuitNow QR, KL-to-PJ multi-warehouse transfers, Table QR & Live Kitchen Display (KDS), and offline-first PWA sync.
 
 ---
 
@@ -25,17 +33,17 @@
 - Sales returns & store credit with automatic stock adjustment
 - **Cashier shifts** with opening/closing float, cash movements, and variance reconciliation
 - ESC/POS thermal receipt printing (WebUSB on Chromium) with browser print & PDF fallback (58mm / 80mm / A4 invoice)
-- **Offline-first PWA mode** â€” queues transactions in IndexedDB and syncs idempotently via `client_uuid`
+- **Offline-first PWA mode** — queues transactions in IndexedDB and syncs idempotently via `client_uuid`
 
 ### F&B: Dine-In & Kitchen Display System (KDS)
-- **Table QR Menu** â€” customers browse and order from their table
-- **Dine-in sessions & bills** â€” multiple order rounds accumulate into one settleable or splittable bill
-- **Kitchen Display System (KDS)** â€” multi-station kitchen boards (Bar, Hot Kitchen, Pastry) with live status updates
+- **Table QR Menu** — customers browse and order from their table
+- **Dine-in sessions & bills** — multiple order rounds accumulate into one settleable or splittable bill
+- **Kitchen Display System (KDS)** — multi-station kitchen boards (Bar, Hot Kitchen, Pastry) with live status updates
 - Floor plan & table area management
 
 ### Multi-Warehouse Inventory & Multi-Outlet
 - Separate stock tracking per warehouse/outlet with synchronized global stock totals
-- Inter-warehouse stock transfers (`draft â†’ sent â†’ received`)
+- Inter-warehouse stock transfers (`draft → sent → received`)
 - Stock opname (audits) and full stock mutation history
 - Batch & expiry tracking (FEFO), composite products/recipes, and low-stock reorder alerts
 - Outlet switcher with per-outlet store profile, receipt printer, payment accounts, and role-scoped access
@@ -54,7 +62,7 @@ All public, application, and API routes are English-first:
 
 | Route | Purpose |
 |---|---|
-| `/` | Public landing page with interactive KiraPOS Malaysian preview |
+| `/` | Public landing page with interactive KiraPOS preview & 30s launch video |
 | `/features` | Full module & feature breakdown |
 | `/documentation` | Installation, architecture, and developer docs |
 | `/roadmap` | Release roadmap and latest GitHub commit status |
@@ -124,8 +132,8 @@ php artisan test
 
 ## Language Support
 
-- **English (`en`)** â€” primary default language across routes, UI, receipts, PDFs, SEO metadata, and API documentation.
-- **Bahasa Melayu (`ms`)** â€” Malaysian Bahasa Melayu localization available via the built-in language switcher (`?lang=ms` on public pages or saved per user inside the app).
+- **English (`en`)** — primary default language across routes, UI, receipts, PDFs, SEO metadata, and API documentation.
+- **Bahasa Melayu (`ms`)** — Malaysian Bahasa Melayu localization available via the built-in language switcher (`?lang=ms` on public pages or saved per user inside the app).
 
 ---
 

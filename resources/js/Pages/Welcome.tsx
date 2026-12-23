@@ -33,7 +33,7 @@ import {
 
 const GITHUB_URL = "https://github.com/ashrafsyhmie/kirapos";
 const DOCS_URL = `${GITHUB_URL}/blob/main/docs/getting-started.md`;
-const GALLERY_URL = `${GITHUB_URL}/blob/main/docs/screenshots.md`;
+const GALLERY_URL = "/features";
 
 const stats = [
     { value: "200+", labelKey: "stats.stars" },
@@ -85,10 +85,10 @@ php artisan key:generate
 php artisan migrate --seed
 php artisan storage:link
 
-# Jalankan server, queue, logs, dan Vite
+# Run server, queue, logs, and Vite
 composer run dev
 
-# Buka http://localhost:8000 dan selesaikan wizard /setup`;
+# Open http://localhost:8000 and complete the /setup wizard`;
 
 export default function Welcome() {
     const { t } = useTranslation("landing");
@@ -179,6 +179,36 @@ export default function Welcome() {
                 </div>
             </section>
 
+            {/* ============ LAUNCH VIDEO ============ */}
+            <section id="video" className="py-20 px-6">
+                <div className="max-w-5xl mx-auto">
+                    <div className="text-center mb-10">
+                        <span className="inline-flex items-center px-3.5 py-1 rounded-full bg-primary-50 dark:bg-primary-950/60 text-primary-600 dark:text-primary-400 text-xs font-semibold border border-primary-100 dark:border-primary-900 mb-4">
+                            {t("video.badge")}
+                        </span>
+                        <h2 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white">
+                            {t("video.title")}
+                        </h2>
+                        <p className="mt-4 text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+                            {t("video.desc")}
+                        </p>
+                    </div>
+
+                    <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-2xl bg-slate-950">
+                        <video
+                            controls
+                            playsInline
+                            preload="metadata"
+                            poster="/media/kirapos-launch-poster.jpg"
+                            className="w-full aspect-video block bg-slate-950"
+                        >
+                            <source src="/media/kirapos-launch.mp4" type="video/mp4" />
+                            {t("video.unsupported")}
+                        </video>
+                    </div>
+                </div>
+            </section>
+
             {/* ============ SCREENSHOTS ============ */}
             <section id="screenshot" className="py-20 px-6">
                 <div className="max-w-7xl mx-auto">
@@ -194,21 +224,19 @@ export default function Welcome() {
                     <KiraPosGalleryGrid t={t} />
 
                     <div className="text-center mt-8">
-                        <a
+                        <Link
                             href={GALLERY_URL}
-                            target="_blank"
-                            rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 text-sm font-medium text-primary-600 dark:text-primary-400 hover:text-primary-700 transition-colors"
                         >
                             {t("screenshots.gallery")}
                             <IconArrowRight size={16} />
-                        </a>
+                        </Link>
                     </div>
                 </div>
             </section>
 
             {/* ============ WORKFLOW ============ */}
-            <section id="alur" className="py-20 px-6">
+            <section id="workflow" className="py-20 px-6">
                 <div className="max-w-7xl mx-auto">
                     <div className="text-center mb-16">
                         <h2 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white">
@@ -319,7 +347,7 @@ export default function Welcome() {
             </section>
 
             {/* ============ FEATURES ============ */}
-            <section id="fitur" className="py-20 px-6 bg-white dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
+            <section id="features" className="py-20 px-6 bg-white dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
                 <div className="max-w-7xl mx-auto">
                     <div className="text-center mb-16">
                         <h2 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white">

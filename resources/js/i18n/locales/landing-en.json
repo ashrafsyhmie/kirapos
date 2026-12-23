@@ -941,5 +941,11 @@
         "cash": "Cash",
         "total": "Total",
         "charge": "Charge"
+    },
+    "video": {
+        "badge": "30-Second Product Walkthrough",
+        "title": "See KiraPOS in Action",
+        "desc": "From Malaysian RM & SST 6% checkout with DuitNow QR to multi-warehouse transfers, live Kitchen Display (KDS), and offline PWA sync.",
+        "unsupported": "Your browser does not support HTML5 video playback."
     }
 }
