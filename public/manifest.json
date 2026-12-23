@@ -1,0 +1,17 @@
+{
+    "name": "KiraPOS — Malaysian Point of Sale",
+    "short_name": "KiraPOS",
+    "description": "Self-hosted Point of Sale system for Malaysian retail & F&B",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#4f46e5",
+    "orientation": "any",
+    "icons": [
+        { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+        { "src": "/images/icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "/images/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    ],
+    "categories": ["business", "finance"],
+    "lang": "en-MY"
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80" fill="none">
+  <defs>
+    <linearGradient id="kp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#3730A3"/>
+    </linearGradient>
+    <linearGradient id="kp-arm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0E7FF"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="8" width="64" height="64" rx="16" fill="url(#kp-bg)"/>
+  <path d="M22 22h9v36h-9V22z" fill="#FFFFFF"/>
+  <path d="M49 22L32 39l6.5 6.5L56 28.5V22h-7z" fill="url(#kp-arm)"/>
+  <path d="M35.5 39L49 58h-9.5L28 42.5 35.5 39z" fill="#FFFFFF"/>
+  <text x="84" y="47" font-family="Inter, 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8" fill="#1E1B4B">Kira<tspan fill="#4F46E5">POS</tspan></text>
+  <text x="85" y="65" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="0.4" fill="#64748B">MALAYSIAN OPEN-SOURCE POINT OF SALE</text>
+</svg>

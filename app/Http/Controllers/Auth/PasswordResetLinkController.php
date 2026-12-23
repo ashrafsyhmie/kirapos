@@ -1,0 +1,67 @@
+<?php
+
+namespace App\Http\Controllers\Auth;
+
+use App\Http\Controllers\Controller;
+use App\Http\Requests\Auth\ForgotPasswordRequest;
+use App\Services\AuditLogService;
+use App\Support\BotGuard;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Support\Facades\Password;
+use Illuminate\Validation\ValidationException;
+use Inertia\Inertia;
+use Inertia\Response;
+
+class PasswordResetLinkController extends Controller
+{
+    public function __construct(
+        private readonly AuditLogService $auditLogService
+    ) {}
+
+    /**
+     * Display the password reset link request view.
+     */
+    public function create(): Response
+    {
+        return Inertia::render('Auth/ForgotPassword', [
+            'status' => session('status'),
+            'botGuard' => BotGuard::payload(),
+        ]);
+    }
+
+    /**
+     * Handle an incoming password reset link request.
+     *
+     * @throws ValidationException
+     */
+    public function store(ForgotPasswordRequest $request): RedirectResponse
+    {
+        $validated = $request->validated();
+
+        // We will send the password reset link to this user. Once we have attempted
+        // to send the link, we will examine the response then see the message we
+        // need to show to the user. Finally, we'll send out a proper response.
+        $status = Password::sendResetLink(
+            $validated
+        );
+
+        $this->auditLogService->log(
+            event: 'auth.password_reset_requested',
+            module: 'auth',
+            auditable: ['target_label' => $validated['email']],
+            description: 'Permintaan reset password dikirim.',
+            meta: [
+                'severity' => 'info',
+                'route' => $request->route()?->getName(),
+            ],
+        );
+
+        if ($status == Password::RESET_LINK_SENT) {
+            return back()->with('status', __($status));
+        }
+
+        throw ValidationException::withMessages([
+            'email' => [trans($status)],
+        ]);
+    }
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://pos.ashrafsyhmie.my/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pos.ashrafsyhmie.my/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pos.ashrafsyhmie.my/?lang=ms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pos.ashrafsyhmie.my/"/>
+  </url>
+  <url>
+    <loc>https://pos.ashrafsyhmie.my/features</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pos.ashrafsyhmie.my/features"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pos.ashrafsyhmie.my/features?lang=ms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pos.ashrafsyhmie.my/features"/>
+  </url>
+  <url>
+    <loc>https://pos.ashrafsyhmie.my/documentation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pos.ashrafsyhmie.my/documentation"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pos.ashrafsyhmie.my/documentation?lang=ms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pos.ashrafsyhmie.my/documentation"/>
+  </url>
+  <url>
+    <loc>https://pos.ashrafsyhmie.my/roadmap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pos.ashrafsyhmie.my/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pos.ashrafsyhmie.my/roadmap?lang=ms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pos.ashrafsyhmie.my/roadmap"/>
+  </url>
+  <url>
+    <loc>https://pos.ashrafsyhmie.my/contributing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pos.ashrafsyhmie.my/contributing"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pos.ashrafsyhmie.my/contributing?lang=ms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pos.ashrafsyhmie.my/contributing"/>
+  </url>
+</urlset>
